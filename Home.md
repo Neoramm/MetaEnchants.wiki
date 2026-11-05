@@ -51,7 +51,7 @@ Handy references:
 - [Included Enchantments](Included-Enchantments): the twenty-four examples that come with the plugin.
 - [Examples](Examples): enchantments you can copy and adapt.
 - [Fixing Problems](Fixing-Problems): when something does not work.
-- [Migrating from EcoHub](../Migrating-From-EcoHub): turn your EcoEnchants enchantments into files for this plugin.
+- [Migrating from EcoHub](https://sapphi.dev/docs/plugins/metacore/migrating-from-eco): turn your EcoEnchants enchantments into files for this plugin.
 - [Migrating from AdvancedEnchantments](Migrating-From-AdvancedEnchantments): turn your AdvancedEnchantments enchantments, and the items of your players, into MetaEnchants.
 
 ## The rule language
