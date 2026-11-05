@@ -2,7 +2,7 @@
 
 The `triggers` section of an enchantment says what it does. Each trigger is a small rule: *when something happens, if some things are true, do some things.*
 
-The rule language is the one explained in the [Trigger Engine Wiki](../Home). If you have never written a trigger, read its [Getting Started](../Getting-Started) first, then come back here.
+The rule language is the one explained in the [Trigger Engine Wiki](https://sapphi.dev/docs/plugins/metacore/triggers). If you have never written a trigger, read its [Getting Started](../Getting-Started) first, then come back here.
 
 ## A first example
 
