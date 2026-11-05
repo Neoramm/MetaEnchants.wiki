@@ -2,7 +2,7 @@
 
 ## A reload or the startup printed errors
 
-Read the [Fixing Errors](../Fixing-Errors) page of the Trigger Engine wiki. It teaches you to read every message. The main ideas are that every mistake is shown with its file and line and often a suggestion, and that **the previous working version keeps being used** when there are errors.
+Read the [Fixing Errors](https://sapphi.dev/docs/plugins/metacore/troubleshooting) page of the Trigger Engine wiki. It teaches you to read every message. The main ideas are that every mistake is shown with its file and line and often a suggestion, and that **the previous working version keeps being used** when there are errors.
 
 An enchantment file with a mistake in one of its options (name, levels, items, rarity...) is **skipped**: the enchantment will not exist until you fix it and restart.
 
