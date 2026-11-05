@@ -56,7 +56,7 @@ Handy references:
 
 ## The rule language
 
-What an enchantment does is written in the same language used by other plugins that share the Trigger Engine. Events, conditions, actions, values and calculations are all explained in the [Trigger Engine Wiki](../Home). This wiki shows how those pieces fit inside an enchantment and covers what is special about them.
+What an enchantment does is written in the same language used by other plugins that share the Trigger Engine. Events, conditions, actions, values and calculations are all explained in the [Trigger Engine Wiki](https://sapphi.dev/docs/plugins/metacore/triggers). This wiki shows how those pieces fit inside an enchantment and covers what is special about them.
 
 ## For plugin developers
 
