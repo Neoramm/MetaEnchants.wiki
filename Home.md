@@ -20,7 +20,7 @@ Anything you can describe with the rule language: heal, hurt, push, give potion 
 
 New here? Follow these pages in order:
 
-1. [Getting Started](Getting-Started.md): installing and the folders.
+1. [Getting Started](Getting-Started): installing and the folders.
 2. [Creating an Enchantment](Creating-An-Enchantment.md): every option of an enchantment file.
 3. [Triggers for Enchantments](Triggers-For-Enchantments.md): what an enchantment does and when.
 4. [Rarities](Rarities.md): the categories that give a color and default numbers.
