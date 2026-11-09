@@ -154,7 +154,7 @@ Some need a closer look:
 | `STOP_KNOCKBACK` | The speed of the target is set to zero right after the hit. |
 | Effects in `EFFECT_STATIC` that do not last (`MESSAGE`, `ADD_HEALTH`...) | An extra trigger on [`activate`](../Events#activate-and-deactivate-when-a-job-or-an-enchantment-starts-or-stops-counting), which runs once when the item is put on, as in AdvancedEnchantments. |
 
-Effects that used to be skipped have their own actions now: `PLANT_SEEDS` with a radius becomes `plant-seeds`, `CACTUS` becomes `hurt-animation`, `PUMPKIN` becomes `pumpkin-view`, `RESET_COMBO`, `STEAL_EXP`, `STEAL_MONEY`, `STEAL_GUARD`, `IGNORE_ARMOR_PROTECTION`, `PERMISSION`, `SET_VARIABLE`, `INVERT_VARIABLE`, `FLY_SPEED` and `ADD_EXP_MCMMO` become the actions of the same name in [Actions](../Actions), and `TELEPORT` and `FIREWORK` are converted too. An effect that needs something the event does not have (like `TELEPORT_BEHIND` without an enemy) is skipped and listed in the report, with how many times it appeared.
+Effects that used to be skipped have their own actions now: `PLANT_SEEDS` with a radius becomes `plant-seeds`, `CACTUS` becomes `hurt-animation`, `PUMPKIN` becomes `pumpkin-view`, `RESET_COMBO`, `STEAL_EXP`, `STEAL_MONEY`, `STEAL_GUARD`, `IGNORE_ARMOR_PROTECTION`, `PERMISSION`, `SET_VARIABLE`, `INVERT_VARIABLE`, `FLY_SPEED` and `ADD_EXP_MCMMO` become the actions of the same name in [Actions](https://sapphi.dev/docs/plugins/metacore/actions), and `TELEPORT` and `FIREWORK` are converted too. An effect that needs something the event does not have (like `TELEPORT_BEHIND` without an enemy) is skipped and listed in the report, with how many times it appeared.
 
 ### Conditions
 
