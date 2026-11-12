@@ -168,7 +168,7 @@ All the checks of the files apply. If something is wrong (an unknown rarity, a l
 
 ## 5. Writing the triggers
 
-Triggers are written with the Trigger Engine's Kotlin DSL inside `triggers { }`. It builds exactly what the YAML would. The whole language is described in the [Trigger Engine Dev Guides](../Dev-Guides#triggers-in-code); here is a summary:
+Triggers are written with the Trigger Engine's Kotlin DSL inside `triggers { }`. It builds exactly what the YAML would. The whole language is described in the [Trigger Engine Dev Guides](https://sapphi.dev/docs/plugins/metacore/developer-api); here is a summary:
 
 ```kotlin
 triggers {
