@@ -45,7 +45,7 @@ Build both jars from this repository:
 ./gradlew :meta-core:shadowJar :enchants-plugin:jar
 ```
 
-The results are `meta-core/build/libs/MetaCore-<version>.jar` and `enchants-plugin/build/libs/MetaEnchants-1.0.0.jar`. Copy both into `libs/` and use them in your build:
+Copy MetaCore and MetaEnchants into `libs/` and use them in your build:
 
 ```kotlin
 plugins {
@@ -59,8 +59,8 @@ repositories {
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.2.build.+")
-    compileOnly(files("libs/MetaEnchants-1.0.0.jar"))
-    compileOnly(files("libs/MetaCore-1.3.0.jar"))
+    compileOnly(files("libs/MetaEnchants.jar"))
+    compileOnly(files("libs/MetaCore.jar"))
 }
 
 kotlin {
